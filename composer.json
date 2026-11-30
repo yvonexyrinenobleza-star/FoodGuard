@@ -1,0 +1,9 @@
+{
+    "name": "foodguard/foodguard-security",
+    "description": "FoodGuard: Machine Learning-Based Food Freshness Classification and Community Food Safety Information System",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "^7.2"
+    }
+}

@@ -1,0 +1,73 @@
+.env
+config/config.php
+vendor/
+logs/*.log
+*.log
+ml_service/.venv/
+ml_service/__pycache__/
+ml_service/src/__pycache__/
+ml_service/models/*.pth
+ml_service/models/*.pt
+ml_service/datasets/raw/**
+ml_service/datasets/processed/**
+!ml_service/datasets/raw/.gitkeep
+!ml_service/datasets/processed/.gitkeep
+.DS_Store
+Thumbs.db
+.history/
+uploads/*
+!uploads/.htaccess
+*.crdownload
+
+# Local backups and private data
+backups/
+logs/
+uploads/*
+!uploads/.htaccess
+
+# Python virtual environments
+.venv/
+venv/
+ml_service/.venv/
+
+# Local secrets and credentials
+.env.*
+!.env.example
+
+# Private configuration and backups
+config/config.php*
+config/*.backup
+config/*.bak
+
+# Uploaded user files
+uploads/*
+!uploads/.htaccess
+
+# Keep database schema and migrations, not database exports
+database/*.sql.gz
+database/*dump*.sql
+
+# Unused registration drafts
+/reg_headers.html
+/reg_page.html
+/reg_page2.html
+
+# Internal security audits and development test reports
+/FOODGUARD_*.md
+
+# Internal audit reports, test reports, and private reference materials
+/docs/
+/documentation/
+
+# Submission draft - submit separately as required
+/FoodGuard_IT107_Submission_Documentation_DRAFT.docx
+
+# Backup files
+*.bak
+*.bak_*
+*_backup.*
+*backup*.py
+
+# Local database exports (keep schema.sql and migrations)
+database/*.sql
+!database/schema.sql

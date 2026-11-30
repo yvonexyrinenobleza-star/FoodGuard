@@ -1,0 +1,6 @@
+<div class="page-heading"><div><p class="eyebrow">ACCESS CONTROL</p><h1>User Management</h1><p>Review accounts and administrator roles.</p></div></div>
+<form class="filter-bar" method="get"><input type="hidden" name="page" value="admin-users"><label class="search-control"><span>⌕</span><input name="q" value="<?= h($search) ?>" placeholder="Search name, username or email" aria-label="Search users"></label><button class="button button-primary">Search</button><a class="button button-outline" href="index.php?page=admin-users">Clear</a></form>
+<section class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Name</th><th>Username</th><th>Email</th><th>Role</th><th>Joined</th></tr></thead><tbody>
+<?php foreach ($users as $account): ?><tr><td><?= h($account['full_name']) ?></td><td>@<?= h($account['username']) ?></td><td><?= h($account['email']) ?></td><td><span class="badge <?= $account['role'] === 'admin' ? 'badge-success' : 'badge-neutral' ?>"><?= h(ucfirst($account['role'])) ?></span></td><td><?= h(date('M j, Y', strtotime($account['created_at']))) ?></td></tr><?php endforeach; ?>
+<?php if (!$users): ?><tr><td colspan="5" class="empty-state">No users found.</td></tr><?php endif; ?>
+</tbody></table></div></section>
